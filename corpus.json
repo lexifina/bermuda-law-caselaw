@@ -1,0 +1,11 @@
+{
+  "path": "bermuda/national/caselaw",
+  "name": "Bermuda: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "bm/national/caselaw",
+  "coverage": "1,635 judgments of the Court of Appeal for Bermuda, the Supreme Court of Bermuda and the Privy Council in appeals from Bermuda, one file and one commit each, dated the day of delivery",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
