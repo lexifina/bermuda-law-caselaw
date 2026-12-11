@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are official texts of the courts:
+
+- Court of Appeal for Bermuda and Supreme Court of Bermuda: published by the Government of Bermuda free of charge for anyone to read at https://www.gov.bm/court-judgments (PDFs). The site states no licence for them; Bermuda's Copyright and Designs Act 2004 makes no exclusion for judgments.
+- Judicial Committee of the Privy Council: published at https://www.jcpc.uk/ ; judgments are Crown copyright, reusable under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), with the source acknowledged.
+
+They are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README). Anyone affected by a decision here can ask for it to be removed by opening an issue.
